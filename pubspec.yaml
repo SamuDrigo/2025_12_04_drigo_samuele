@@ -11,6 +11,10 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.3.6
+  talker_riverpod_logger: ^1.0.3
+  reactive_forms: ^14.1.1
+
 
 dev_dependencies:
   flutter_test:
